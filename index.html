@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Comparación de dos números</title>
+  <style>
+    body { font-family: Arial, sans-serif; max-width: 700px; margin: 40px auto; padding: 0 16px; }
+    .card { background:#f6f6f6; padding: 16px; border-radius: 12px; }
+    .row { display:flex; gap: 10px; flex-wrap: wrap; align-items: center; margin: 10px 0; }
+    input, button { padding: 10px; border-radius: 10px; border: 1px solid #ccc; }
+    button { cursor: pointer; }
+    #salida { font-weight: bold; margin-top: 12px; }
+    .hint { color:#444; font-size: 14px; }
+  </style>
+</head>
+<body>
+
+  <h1>Comparación de dos números</h1>
+  <p class="hint">Abre la consola (F12 → Console) para ver el resultado también.</p>
+
+  <div class="card">
+    <div class="row">
+      <label for="num1"><b>Número 1:</b></label>
+      <input id="num1" type="number" step="any" placeholder="Ej: 10" />
+    </div>
+
+    <div class="row">
+      <label for="num2"><b>Número 2:</b></label>
+      <input id="num2" type="number" step="any" placeholder="Ej: 5" />
+    </div>
+
+    <div class="row">
+      <button id="btnComparar">Comparar</button>
+      <button id="btnLimpiar" type="button">Limpiar</button>
+    </div>
+
+    <div id="salida">Resultado: —</div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
